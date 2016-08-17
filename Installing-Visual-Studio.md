@@ -16,6 +16,7 @@ Press the "Download Community 2015" button as shown in the image below ![image](
 2. Choose your installation location using the "..." button.
 3. Choose "Default".
 4. Press "Install".
+5. Wait until the installation is finished.
 
 As shown up in the image below
 
