@@ -17,3 +17,13 @@ Press the "Download Community 2015" button.
 3. Choose "Default".
 4. Press "Install".
 5. Wait until the installation is finished.
+
+## **Part 3: Registering the product**
+
+You will need to insert a username and a password into the system.
+Pay attention please, you should follow the instructions:
+
+1. Click on "Add an account" in the bottom-left side of the screen.
+2. Register the username: nesstechmail@gmail.com
+3. Regsiter the password: Ness12345
+4. Click "Register".
