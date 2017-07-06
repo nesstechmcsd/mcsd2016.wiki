@@ -1,4 +1,4 @@
-# **MCSD Course 2016 !**
+# **MCSD Course 2017!**
 
 ### **Instructor:** Uriah Ahrak.
 
@@ -9,5 +9,5 @@ the students for the 70-483 exam.
 
 ### **Course material**
 
-Available [here](https://piazza.com/ness-tech.co.il/winter2016/1/resources)
+Available [here](https://piazza.com/ness-tech.co.il/winter2017/2/resources)
 
